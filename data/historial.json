@@ -217,6 +217,42 @@
     "orange",
     "vodafone"
    ]
+  },
+  {
+   "app": "laboratorios",
+   "tipo": "bloqueo",
+   "ruta": "publica",
+   "inicio": "2026-11-29T12:47:18Z",
+   "fin": null,
+   "operadores": [
+    "digi",
+    "movistar",
+    "vodafone"
+   ]
+  },
+  {
+   "app": "rotaciones",
+   "tipo": "bloqueo",
+   "ruta": "publica",
+   "inicio": "2026-11-29T12:47:18Z",
+   "fin": null,
+   "operadores": [
+    "digi",
+    "movistar",
+    "vodafone"
+   ]
+  },
+  {
+   "app": "sesiones",
+   "tipo": "bloqueo",
+   "ruta": "publica",
+   "inicio": "2026-11-29T12:47:18Z",
+   "fin": null,
+   "operadores": [
+    "digi",
+    "movistar",
+    "vodafone"
+   ]
   }
  ]
 }
