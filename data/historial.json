@@ -391,6 +391,8 @@
    "fin": null,
    "operadores": [
     "digi",
+    "movistar",
+    "orange",
     "vodafone"
    ]
   },
@@ -402,6 +404,8 @@
    "fin": null,
    "operadores": [
     "digi",
+    "movistar",
+    "orange",
     "vodafone"
    ]
   },
@@ -413,6 +417,8 @@
    "fin": null,
    "operadores": [
     "digi",
+    "movistar",
+    "orange",
     "vodafone"
    ]
   }
