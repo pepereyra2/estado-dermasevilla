@@ -382,6 +382,36 @@
     "orange",
     "vodafone"
    ]
+  },
+  {
+   "app": "laboratorios",
+   "tipo": "bloqueo",
+   "ruta": "publica",
+   "inicio": "2026-12-12T17:17:18Z",
+   "fin": null,
+   "operadores": [
+    "vodafone"
+   ]
+  },
+  {
+   "app": "rotaciones",
+   "tipo": "bloqueo",
+   "ruta": "publica",
+   "inicio": "2026-12-12T17:17:18Z",
+   "fin": null,
+   "operadores": [
+    "vodafone"
+   ]
+  },
+  {
+   "app": "sesiones",
+   "tipo": "bloqueo",
+   "ruta": "publica",
+   "inicio": "2026-12-12T17:17:18Z",
+   "fin": null,
+   "operadores": [
+    "vodafone"
+   ]
   }
  ]
 }
