@@ -1,6 +1,6 @@
 {
  "titulo": "Estado del acceso · Dermatología HUVR",
- "ultima_comprobacion": "2026-12-13T21:17:17Z",
+ "ultima_comprobacion": "2026-12-13T21:47:16Z",
  "fuente_ok": true,
  "operadores": [
   "movistar",
@@ -47,10 +47,10 @@
     }
    },
    "http": {
-    "ok": true,
-    "codigo": 200
+    "ok": false,
+    "codigo": 530
    },
-   "fallos_seguidos": 0,
+   "fallos_seguidos": 1,
    "caida": false
   },
   {
@@ -83,10 +83,10 @@
     }
    },
    "http": {
-    "ok": true,
-    "codigo": 200
+    "ok": false,
+    "codigo": 530
    },
-   "fallos_seguidos": 0,
+   "fallos_seguidos": 1,
    "caida": false
   },
   {
@@ -119,12 +119,12 @@
     }
    },
    "http": {
-    "ok": true,
-    "codigo": 200
+    "ok": false,
+    "codigo": 530
    },
-   "fallos_seguidos": 0,
+   "fallos_seguidos": 1,
    "caida": false
   }
  ],
- "ultima_publicacion": "2026-12-13T21:17:17Z"
+ "ultima_publicacion": "2026-12-13T21:47:16Z"
 }
