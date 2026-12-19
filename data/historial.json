@@ -474,7 +474,11 @@
    "inicio": "2026-12-19T17:17:22Z",
    "fin": null,
    "operadores": [
-    "digi"
+    "digi",
+    "masmovil",
+    "movistar",
+    "orange",
+    "vodafone"
    ]
   },
   {
@@ -484,7 +488,11 @@
    "inicio": "2026-12-19T17:17:22Z",
    "fin": null,
    "operadores": [
-    "digi"
+    "digi",
+    "masmovil",
+    "movistar",
+    "orange",
+    "vodafone"
    ]
   },
   {
@@ -494,7 +502,11 @@
    "inicio": "2026-12-19T17:17:22Z",
    "fin": null,
    "operadores": [
-    "digi"
+    "digi",
+    "masmovil",
+    "movistar",
+    "orange",
+    "vodafone"
    ]
   }
  ]
