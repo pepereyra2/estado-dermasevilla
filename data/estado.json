@@ -1,6 +1,6 @@
 {
  "titulo": "Estado del acceso · Dermatología HUVR",
- "ultima_comprobacion": "2026-12-20T15:17:23Z",
+ "ultima_comprobacion": "2026-12-20T15:32:40Z",
  "fuente_ok": true,
  "operadores": [
   "movistar",
@@ -40,6 +40,7 @@
      "operadores": [
       "movistar",
       "vodafone",
+      "orange",
       "masmovil",
       "digi"
      ]
@@ -75,6 +76,7 @@
      "operadores": [
       "movistar",
       "vodafone",
+      "orange",
       "masmovil",
       "digi"
      ]
@@ -110,6 +112,7 @@
      "operadores": [
       "movistar",
       "vodafone",
+      "orange",
       "masmovil",
       "digi"
      ]
@@ -123,5 +126,5 @@
    "caida": false
   }
  ],
- "ultima_publicacion": "2026-12-20T15:17:23Z"
+ "ultima_publicacion": "2026-12-20T15:32:40Z"
 }
