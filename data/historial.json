@@ -517,6 +517,7 @@
    "fin": null,
    "operadores": [
     "digi",
+    "masmovil",
     "movistar",
     "vodafone"
    ]
@@ -529,6 +530,7 @@
    "fin": null,
    "operadores": [
     "digi",
+    "masmovil",
     "movistar",
     "vodafone"
    ]
@@ -541,6 +543,7 @@
    "fin": null,
    "operadores": [
     "digi",
+    "masmovil",
     "movistar",
     "vodafone"
    ]
