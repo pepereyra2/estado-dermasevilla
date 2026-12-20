@@ -514,7 +514,7 @@
    "tipo": "bloqueo",
    "ruta": "publica",
    "inicio": "2026-12-20T15:02:25Z",
-   "fin": null,
+   "fin": "2026-12-20T23:02:26Z",
    "operadores": [
     "digi",
     "masmovil",
@@ -528,7 +528,7 @@
    "tipo": "bloqueo",
    "ruta": "publica",
    "inicio": "2026-12-20T15:02:25Z",
-   "fin": null,
+   "fin": "2026-12-20T23:02:26Z",
    "operadores": [
     "digi",
     "masmovil",
@@ -542,7 +542,7 @@
    "tipo": "bloqueo",
    "ruta": "publica",
    "inicio": "2026-12-20T15:02:25Z",
-   "fin": null,
+   "fin": "2026-12-20T23:02:26Z",
    "operadores": [
     "digi",
     "masmovil",
