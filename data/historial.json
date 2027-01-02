@@ -550,6 +550,36 @@
     "orange",
     "vodafone"
    ]
+  },
+  {
+   "app": "laboratorios",
+   "tipo": "bloqueo",
+   "ruta": "publica",
+   "inicio": "2027-01-02T13:17:19Z",
+   "fin": null,
+   "operadores": [
+    "digi"
+   ]
+  },
+  {
+   "app": "rotaciones",
+   "tipo": "bloqueo",
+   "ruta": "publica",
+   "inicio": "2027-01-02T13:17:19Z",
+   "fin": null,
+   "operadores": [
+    "digi"
+   ]
+  },
+  {
+   "app": "sesiones",
+   "tipo": "bloqueo",
+   "ruta": "publica",
+   "inicio": "2027-01-02T13:17:19Z",
+   "fin": null,
+   "operadores": [
+    "digi"
+   ]
   }
  ]
 }
