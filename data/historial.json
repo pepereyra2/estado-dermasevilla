@@ -558,7 +558,9 @@
    "inicio": "2027-01-02T13:17:19Z",
    "fin": null,
    "operadores": [
-    "digi"
+    "digi",
+    "orange",
+    "vodafone"
    ]
   },
   {
@@ -568,7 +570,9 @@
    "inicio": "2027-01-02T13:17:19Z",
    "fin": null,
    "operadores": [
-    "digi"
+    "digi",
+    "orange",
+    "vodafone"
    ]
   },
   {
@@ -578,7 +582,9 @@
    "inicio": "2027-01-02T13:17:19Z",
    "fin": null,
    "operadores": [
-    "digi"
+    "digi",
+    "orange",
+    "vodafone"
    ]
   }
  ]
